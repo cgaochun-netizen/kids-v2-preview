@@ -2,7 +2,7 @@ window.KIDS_DATA = {
   "meta": {
     "totalWords": 612,
     "totalThemes": 33,
-    "withImages": 24,
+    "withImages": 32,
     "withPhonics": 85
   },
   "themes": [
@@ -123,10 +123,10 @@ window.KIDS_DATA = {
         "w_pig",
         "w_duck",
         "w_rabbit",
-        "w_fox",
         "w_panda",
         "w_bear",
         "w_lion",
+        "w_fox",
         "w_bird",
         "w_fly",
         "w_frog",
@@ -2502,10 +2502,10 @@ window.KIDS_DATA = {
         "w_pig",
         "w_duck",
         "w_rabbit",
-        "w_fox",
         "w_panda",
         "w_bear",
         "w_lion",
+        "w_fox",
         "w_bird",
         "w_fly",
         "w_frog",
@@ -3620,7 +3620,7 @@ window.KIDS_DATA = {
       "exEn": "The rabbit has long ears.",
       "exCn": "兔子有长耳朵。",
       "emoji": "🐰",
-      "image": null,
+      "image": "assets/words/rabbit.jpg",
       "chunks": [
         {
           "t": "r",
@@ -3788,7 +3788,7 @@ window.KIDS_DATA = {
       "exEn": "I learn the word 'panda' today.",
       "exCn": "我今天学会了单词“熊猫”。",
       "emoji": "🐼",
-      "image": null,
+      "image": "assets/words/panda.jpg",
       "chunks": [
         {
           "t": "p",
@@ -3832,7 +3832,7 @@ window.KIDS_DATA = {
       "exEn": "The brown bear likes honey.",
       "exCn": "棕熊喜欢吃蜂蜜。",
       "emoji": "🐻",
-      "image": null,
+      "image": "assets/words/bear.jpg",
       "chunks": [
         {
           "t": "b",
@@ -3879,7 +3879,7 @@ window.KIDS_DATA = {
       "exEn": "A golden-maned lion rested calmly on a warm flat boulder.",
       "exCn": "一头金色鬃毛的狮子安详地卧在温暖的平岩石上。",
       "emoji": "🦁",
-      "image": null,
+      "image": "assets/words/lion.jpg",
       "chunks": [
         {
           "t": "l",
@@ -8189,7 +8189,7 @@ window.KIDS_DATA = {
       "exEn": "High five! Five fingers.",
       "exCn": "击掌！五根手指。",
       "emoji": "5️⃣",
-      "image": null,
+      "image": "assets/words/five.jpg",
       "chunks": [
         {
           "t": "f",
@@ -8228,7 +8228,7 @@ window.KIDS_DATA = {
       "exEn": "Six birds sing in a tree.",
       "exCn": "六只小鸟在树上唱歌。",
       "emoji": "6️⃣",
-      "image": null,
+      "image": "assets/words/six.jpg",
       "chunks": [
         {
           "t": "s",
@@ -8262,7 +8262,7 @@ window.KIDS_DATA = {
       "exEn": "Seven days make a week.",
       "exCn": "七天是一周。",
       "emoji": "7️⃣",
-      "image": null,
+      "image": "assets/words/seven.jpg",
       "chunks": [
         {
           "t": "s",
@@ -8301,7 +8301,7 @@ window.KIDS_DATA = {
       "exEn": "Eight bright stars shine.",
       "exCn": "八颗亮晶晶的星星。",
       "emoji": "8️⃣",
-      "image": null,
+      "image": "assets/words/eight.jpg",
       "chunks": [
         {
           "t": "ei",
