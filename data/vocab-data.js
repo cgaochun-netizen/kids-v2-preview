@@ -2,7 +2,7 @@ window.KIDS_DATA = {
   "meta": {
     "totalWords": 612,
     "totalThemes": 33,
-    "withImages": 20,
+    "withImages": 24,
     "withPhonics": 85
   },
   "themes": [
@@ -17,14 +17,14 @@ window.KIDS_DATA = {
       "sceneId": null,
       "wordIds": [
         "w_apple",
+        "w_pear",
+        "w_peach",
         "w_strawberry",
         "w_orange",
         "w_banana",
-        "w_pear",
-        "w_peach",
-        "w_mango",
         "w_grape",
         "w_watermelon",
+        "w_mango",
         "w_tomato",
         "w_potato",
         "w_cucumber",
@@ -2402,14 +2402,14 @@ window.KIDS_DATA = {
       "desc": "按主题精学 水果蔬菜 全部高频单词",
       "wordIds": [
         "w_apple",
+        "w_pear",
+        "w_peach",
         "w_strawberry",
         "w_orange",
         "w_banana",
-        "w_pear",
-        "w_peach",
-        "w_mango",
         "w_grape",
         "w_watermelon",
+        "w_mango",
         "w_tomato",
         "w_potato",
         "w_cucumber",
@@ -4043,7 +4043,7 @@ window.KIDS_DATA = {
       "exEn": "Striped green watermelons and bright red slices cooled the morning.",
       "exCn": "绿皮花纹大西瓜和鲜红瓜片带来了清晨的清凉。",
       "emoji": "🍉",
-      "image": null,
+      "image": "assets/words/watermelon.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -4061,7 +4061,7 @@ window.KIDS_DATA = {
       "exEn": "The friendly shopkeeper held up purple and green grape bunches.",
       "exCn": "友善的摊主举起紫葡萄和青葡萄串。",
       "emoji": "🍇",
-      "image": null,
+      "image": "assets/words/grape.jpg",
       "chunks": [
         {
           "t": "gr",
@@ -15045,7 +15045,7 @@ window.KIDS_DATA = {
       "exEn": "This pink peach is juicy.",
       "exCn": "这个粉桃子很多汁。",
       "emoji": "🍑",
-      "image": null,
+      "image": "assets/words/peach.jpg",
       "chunks": [
         {
           "t": "p",
@@ -15079,7 +15079,7 @@ window.KIDS_DATA = {
       "exEn": "Eat a crisp green pear.",
       "exCn": "吃一个脆脆的绿梨。",
       "emoji": "🍐",
-      "image": null,
+      "image": "assets/words/pear.jpg",
       "chunks": [
         {
           "t": "p",

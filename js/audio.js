@@ -105,7 +105,7 @@
     const manifest = window.KIDS_AUDIO_MANIFEST || {};
     const localWord = manifest.words?.[accent]?.[slug];
     if (localWord) {
-      try { await playUrl(localWord, rate); return; } catch (_) {}
+      try { await playUrl(localWord + '?v=kids2', rate); return; } catch (_) {}
     }
     try { await playUrl(youdaoUrl(text, accent), rate); return; } catch (_) {}
     await speakBrowser(text, accent, rate);
@@ -120,7 +120,7 @@
       const key = `${opts.storyId}_${opts.lineIdx}`;
       const localStory = manifest.stories?.[accent]?.[key];
       if (localStory) {
-        try { await playUrl(localStory, rate); return; } catch (_) {}
+        try { await playUrl(localStory + '?v=kids2', rate); return; } catch (_) {}
       }
     }
     if (text.length <= 60) {
