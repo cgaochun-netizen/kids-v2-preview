@@ -2,7 +2,7 @@ window.KIDS_DATA = {
   "meta": {
     "totalWords": 612,
     "totalThemes": 33,
-    "withImages": 68,
+    "withImages": 96,
     "withPhonics": 85
   },
   "themes": [
@@ -211,12 +211,12 @@ window.KIDS_DATA = {
       "sceneId": "study",
       "wordIds": [
         "w_pen",
+        "w_violin",
         "w_ruler",
         "w_pencil",
         "w_crayon",
         "w_coloured_pencil",
         "w_rubber",
-        "w_violin",
         "w_robot",
         "w_big",
         "w_small",
@@ -261,14 +261,14 @@ window.KIDS_DATA = {
       "wordIds": [
         "w_grandpa",
         "w_dad",
-        "w_father",
         "w_mum",
+        "w_grandma",
+        "w_father",
         "w_mother",
         "w_sister",
         "w_brother",
         "w_parent",
         "w_baby",
-        "w_grandma",
         "w_uncle",
         "w_aunt",
         "w_cousin",
@@ -337,11 +337,11 @@ window.KIDS_DATA = {
         "w_t_shirt",
         "w_sock",
         "w_coat",
+        "w_shoe",
+        "w_dress",
         "w_shirt",
         "w_size",
-        "w_shoe",
         "w_glove",
-        "w_dress",
         "w_raincoat",
         "w_jacket",
         "w_clothes",
@@ -364,6 +364,7 @@ window.KIDS_DATA = {
         "w_sun",
         "w_star",
         "w_flower",
+        "w_tree",
         "w_spring",
         "w_summer",
         "w_butterfly",
@@ -374,7 +375,6 @@ window.KIDS_DATA = {
         "w_leaf",
         "w_mountain",
         "w_ice",
-        "w_tree",
         "w_snowman",
         "w_autumn",
         "w_fall",
@@ -416,21 +416,21 @@ window.KIDS_DATA = {
       "emoji": "☀️",
       "bg": "#E0F2FE",
       "accent": "#0EA5E9",
-      "cover": null,
+      "cover": "assets/covers/weather.jpg",
       "sceneId": null,
       "wordIds": [
+        "w_rainy",
+        "w_cloudy",
+        "w_sunny",
+        "w_snowy",
         "w_weather",
         "w_hot",
         "w_cold",
-        "w_rainy",
         "w_fog",
         "w_snow",
-        "w_cloudy",
         "w_wind",
         "w_warm",
-        "w_sunny",
         "w_fine",
-        "w_snowy",
         "w_windy",
         "w_cool"
       ]
@@ -442,7 +442,7 @@ window.KIDS_DATA = {
       "emoji": "🧸",
       "bg": "#FFFBEB",
       "accent": "#D97706",
-      "cover": null,
+      "cover": "assets/covers/items.jpg",
       "sceneId": "living",
       "wordIds": [
         "w_book",
@@ -479,7 +479,7 @@ window.KIDS_DATA = {
       "emoji": "🏠",
       "bg": "#FFF7ED",
       "accent": "#EA580C",
-      "cover": null,
+      "cover": "assets/covers/home.jpg",
       "sceneId": "living",
       "wordIds": [
         "w_family",
@@ -509,9 +509,13 @@ window.KIDS_DATA = {
       "emoji": "⚽",
       "bg": "#F0F9FF",
       "accent": "#0284C7",
-      "cover": null,
+      "cover": "assets/covers/sports.jpg",
       "sceneId": null,
       "wordIds": [
+        "w_tennis",
+        "w_football",
+        "w_ping_pong",
+        "w_basketball",
         "w_goal",
         "w_race",
         "w_sport",
@@ -519,12 +523,8 @@ window.KIDS_DATA = {
         "w_join",
         "w_exercise",
         "w_club",
-        "w_tennis",
         "w_player",
         "w_ice_skate",
-        "w_football",
-        "w_ping_pong",
-        "w_basketball",
         "w_badminton",
         "w_cycling",
         "w_skiing"
@@ -537,14 +537,14 @@ window.KIDS_DATA = {
       "emoji": "🎹",
       "bg": "#F5F3FF",
       "accent": "#8B5CF6",
-      "cover": null,
+      "cover": "assets/covers/music.jpg",
       "sceneId": "study",
       "wordIds": [
         "w_piano",
         "w_guitar",
+        "w_drum",
         "w_erhu",
         "w_show",
-        "w_drum",
         "w_sing",
         "w_dance"
       ]
@@ -556,7 +556,7 @@ window.KIDS_DATA = {
       "emoji": "🏫",
       "bg": "#EFF6FF",
       "accent": "#2563EB",
-      "cover": null,
+      "cover": "assets/covers/school.jpg",
       "sceneId": null,
       "wordIds": [
         "w_school",
@@ -583,7 +583,7 @@ window.KIDS_DATA = {
       "emoji": "📚",
       "bg": "#F0F9FF",
       "accent": "#3B82F6",
-      "cover": null,
+      "cover": "assets/covers/subjects.jpg",
       "sceneId": null,
       "wordIds": [
         "w_subject",
@@ -602,7 +602,7 @@ window.KIDS_DATA = {
       "emoji": "📅",
       "bg": "#FEF3C7",
       "accent": "#CA8A04",
-      "cover": null,
+      "cover": "assets/covers/weeks.jpg",
       "sceneId": null,
       "wordIds": [
         "w_monday",
@@ -622,7 +622,7 @@ window.KIDS_DATA = {
       "emoji": "🗓️",
       "bg": "#FFE4E6",
       "accent": "#E11D48",
-      "cover": null,
+      "cover": "assets/covers/months.jpg",
       "sceneId": null,
       "wordIds": [
         "w_january",
@@ -646,7 +646,7 @@ window.KIDS_DATA = {
       "emoji": "⏰",
       "bg": "#EDE9FE",
       "accent": "#7C3AED",
-      "cover": null,
+      "cover": "assets/covers/time.jpg",
       "sceneId": null,
       "wordIds": [
         "w_year",
@@ -675,7 +675,7 @@ window.KIDS_DATA = {
       "emoji": "👩‍⚕️",
       "bg": "#E0E7FF",
       "accent": "#4F46E5",
-      "cover": null,
+      "cover": "assets/covers/jobs.jpg",
       "sceneId": null,
       "wordIds": [
         "w_teacher",
@@ -706,7 +706,7 @@ window.KIDS_DATA = {
       "emoji": "🏞️",
       "bg": "#DCFCE7",
       "accent": "#16A34A",
-      "cover": null,
+      "cover": "assets/covers/places.jpg",
       "sceneId": null,
       "wordIds": [
         "w_park",
@@ -2586,12 +2586,12 @@ window.KIDS_DATA = {
       "desc": "按主题精学 文具教室 全部高频单词",
       "wordIds": [
         "w_pen",
+        "w_violin",
         "w_ruler",
         "w_pencil",
         "w_crayon",
         "w_coloured_pencil",
         "w_rubber",
-        "w_violin",
         "w_robot",
         "w_big",
         "w_small",
@@ -2632,14 +2632,14 @@ window.KIDS_DATA = {
       "wordIds": [
         "w_grandpa",
         "w_dad",
-        "w_father",
         "w_mum",
+        "w_grandma",
+        "w_father",
         "w_mother",
         "w_sister",
         "w_brother",
         "w_parent",
         "w_baby",
-        "w_grandma",
         "w_uncle",
         "w_aunt",
         "w_cousin",
@@ -3196,7 +3196,7 @@ window.KIDS_DATA = {
       "exEn": "Grandpa likes morning tea.",
       "exCn": "爷爷喜欢喝早茶。",
       "emoji": "👴",
-      "image": null,
+      "image": "assets/words/grandpa.jpg",
       "chunks": null,
       "sceneId": "living"
     },
@@ -3214,7 +3214,7 @@ window.KIDS_DATA = {
       "exEn": "Dad drives me to school.",
       "exCn": "爸爸开车送我上学。",
       "emoji": "👨",
-      "image": null,
+      "image": "assets/words/dad.jpg",
       "chunks": null,
       "sceneId": "living"
     },
@@ -3250,7 +3250,7 @@ window.KIDS_DATA = {
       "exEn": "Mum bakes sweet bread.",
       "exCn": "妈妈烤香甜的面包。",
       "emoji": "👩",
-      "image": null,
+      "image": "assets/words/mum.jpg",
       "chunks": null,
       "sceneId": "living"
     },
@@ -3358,7 +3358,7 @@ window.KIDS_DATA = {
       "exEn": "Grandma tells funny stories.",
       "exCn": "奶奶会讲有趣的故事。",
       "emoji": "👵",
-      "image": null,
+      "image": "assets/words/grandma.jpg",
       "chunks": null,
       "sceneId": "living"
     },
@@ -4538,7 +4538,7 @@ window.KIDS_DATA = {
       "exEn": "I learn the word 'flower' today.",
       "exCn": "我今天学会了单词“花；花朵”。",
       "emoji": "🌸",
-      "image": null,
+      "image": "assets/words/flower.jpg",
       "chunks": null,
       "sceneId": "park"
     },
@@ -4592,7 +4592,7 @@ window.KIDS_DATA = {
       "exEn": "I learn the word 'sun' today.",
       "exCn": "我今天学会了单词“太阳”。",
       "emoji": "☀️",
-      "image": null,
+      "image": "assets/words/sun.jpg",
       "chunks": [
         {
           "t": "s",
@@ -4770,7 +4770,7 @@ window.KIDS_DATA = {
       "exEn": "I learn the word 'tree' today.",
       "exCn": "我今天学会了单词“树”。",
       "emoji": "🌳",
-      "image": null,
+      "image": "assets/words/tree.jpg",
       "chunks": null,
       "sceneId": "park"
     },
@@ -5148,7 +5148,7 @@ window.KIDS_DATA = {
       "exEn": "I learn the word 'star' today.",
       "exCn": "我今天学会了单词“星星”。",
       "emoji": "⭐",
-      "image": null,
+      "image": "assets/words/star.jpg",
       "chunks": [
         {
           "t": "st",
@@ -8966,7 +8966,7 @@ window.KIDS_DATA = {
       "exEn": "Take an umbrella on rainy days.",
       "exCn": "下雨天要带伞。",
       "emoji": "🌧️",
-      "image": null,
+      "image": "assets/words/rainy.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -9020,7 +9020,7 @@ window.KIDS_DATA = {
       "exEn": "It will be cloudy this afternoon.",
       "exCn": "今天下午会多云。",
       "emoji": "☁️",
-      "image": null,
+      "image": "assets/words/cloudy.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -9074,7 +9074,7 @@ window.KIDS_DATA = {
       "exEn": "It was sunny, so we went for a walk.",
       "exCn": "天气晴朗，所以我们出去散步了。",
       "emoji": "☀️",
-      "image": null,
+      "image": "assets/words/sunny.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -9110,7 +9110,7 @@ window.KIDS_DATA = {
       "exEn": "We built a snowman on a snowy morning.",
       "exCn": "我们在一个下雪的早晨堆了个雪人。",
       "emoji": "🌨️",
-      "image": null,
+      "image": "assets/words/snowy.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -9164,7 +9164,7 @@ window.KIDS_DATA = {
       "exEn": "He tossed his square graduation cap joyfully toward the ceiling.",
       "exCn": "他欢快地把方形毕业帽高高抛向天花板。",
       "emoji": "🧢",
-      "image": null,
+      "image": "assets/words/cap.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -9182,7 +9182,7 @@ window.KIDS_DATA = {
       "exEn": "This sky-blue skirt matches her white shirt well.",
       "exCn": "这条天蓝色短裙和她的白衬衫很搭。",
       "emoji": "👗",
-      "image": null,
+      "image": "assets/words/skirt.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -9200,7 +9200,7 @@ window.KIDS_DATA = {
       "exEn": "She put a straw sun hat on the wooden stool.",
       "exCn": "她把一顶草编太阳帽放在木凳上。",
       "emoji": "👒",
-      "image": null,
+      "image": "assets/words/hat.jpg",
       "chunks": [
         {
           "t": "h",
@@ -9234,7 +9234,7 @@ window.KIDS_DATA = {
       "exEn": "I learn the word 'T-shirt' today.",
       "exCn": "我今天学会了单词“T-shirt”。",
       "emoji": "👕",
-      "image": null,
+      "image": "assets/words/t_shirt.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -9252,7 +9252,7 @@ window.KIDS_DATA = {
       "exEn": "My striped socks are next to my sports shoes.",
       "exCn": "我的条纹短袜就放在运动鞋旁边。",
       "emoji": "🧦",
-      "image": null,
+      "image": "assets/words/sock.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -9270,7 +9270,7 @@ window.KIDS_DATA = {
       "exEn": "Her thick pastel coat kept her cosy on the frozen rink.",
       "exCn": "她厚实的粉彩外套让她在冰场上保持温暖。",
       "emoji": "🧥",
-      "image": null,
+      "image": "assets/words/coat.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -9324,7 +9324,7 @@ window.KIDS_DATA = {
       "exEn": "I learn the word 'shoe' today.",
       "exCn": "我今天学会了单词“鞋子”。",
       "emoji": "👟",
-      "image": null,
+      "image": "assets/words/shoe.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -9360,7 +9360,7 @@ window.KIDS_DATA = {
       "exEn": "The smiling girl is wearing a pretty yellow dress.",
       "exCn": "微笑的女孩穿着一条漂亮的黄色连衣裙。",
       "emoji": "👗",
-      "image": null,
+      "image": "assets/words/dress.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -9504,7 +9504,7 @@ window.KIDS_DATA = {
       "exEn": "The smiling boy played a glossy snow-white grand piano on stage.",
       "exCn": "微笑的男孩在台上弹奏一架闪亮的雪白三角钢琴。",
       "emoji": "🎹",
-      "image": null,
+      "image": "assets/words/piano.jpg",
       "chunks": null,
       "sceneId": "study"
     },
@@ -9522,7 +9522,7 @@ window.KIDS_DATA = {
       "exEn": "The wooden guitar stood neatly on its stand.",
       "exCn": "木吉他整齐地立在琴架上。",
       "emoji": "🎸",
-      "image": null,
+      "image": "assets/words/guitar.jpg",
       "chunks": null,
       "sceneId": "study"
     },
@@ -9576,7 +9576,7 @@ window.KIDS_DATA = {
       "exEn": "The boy is happily playing the red festival drum.",
       "exCn": "男孩正开心地敲着红色的节庆大鼓。",
       "emoji": "🥁",
-      "image": null,
+      "image": "assets/words/drum.jpg",
       "chunks": null,
       "sceneId": "study"
     },
@@ -9756,7 +9756,7 @@ window.KIDS_DATA = {
       "exEn": "He swung his racket to hit the green tennis ball.",
       "exCn": "他挥动球拍击打绿色的网球。",
       "emoji": "🎾",
-      "image": null,
+      "image": "assets/words/tennis.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -9810,7 +9810,7 @@ window.KIDS_DATA = {
       "exEn": "The boy is kicking a football on the green grass.",
       "exCn": "男孩正在绿草地上踢足球。",
       "emoji": "⚽",
-      "image": null,
+      "image": "assets/words/football.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -9828,7 +9828,7 @@ window.KIDS_DATA = {
       "exEn": "Let's play ping-pong!",
       "exCn": "我们打乒乓球吧！",
       "emoji": "🏓",
-      "image": null,
+      "image": "assets/words/ping_pong.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -9846,7 +9846,7 @@ window.KIDS_DATA = {
       "exEn": "He jumped high to shoot the basketball.",
       "exCn": "他高高跃起投篮。",
       "emoji": "🏀",
-      "image": null,
+      "image": "assets/words/basketball.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -14588,7 +14588,7 @@ window.KIDS_DATA = {
       "exEn": "La, la, la! Play the sweet violin!",
       "exCn": "啦啦啦！拉响优美的小提琴！",
       "emoji": "🎻",
-      "image": null,
+      "image": "assets/words/violin.jpg",
       "chunks": [
         {
           "t": "vi",
