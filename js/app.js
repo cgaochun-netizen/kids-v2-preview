@@ -280,7 +280,7 @@
     $('#view-cards').innerHTML = `
       <div class="cards-filter-bar">
         <button class="pill-filter ${activeThemeFilter === 'all' ? 'active' : ''}" data-f="all">全部 (${DATA.themes.length})</button>
-        <button class="pill-filter ${activeThemeFilter === 'featured' ? 'active' : ''}" data-f="featured">3D 精选 (8)</button>
+        <button class="pill-filter ${activeThemeFilter === 'featured' ? 'active' : ''}" data-f="featured">3D 精选 (${DATA.themes.filter((t) => t.cover).length})</button>
         <button class="pill-filter ${activeThemeFilter === 'scene' ? 'active' : ''}" data-f="scene">实景寻宝</button>
       </div>
       <div class="themes-grid">

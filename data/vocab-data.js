@@ -2,7 +2,7 @@ window.KIDS_DATA = {
   "meta": {
     "totalWords": 612,
     "totalThemes": 33,
-    "withImages": 32,
+    "withImages": 68,
     "withPhonics": 85
   },
   "themes": [
@@ -21,10 +21,10 @@ window.KIDS_DATA = {
         "w_peach",
         "w_strawberry",
         "w_orange",
+        "w_mango",
         "w_banana",
         "w_grape",
         "w_watermelon",
-        "w_mango",
         "w_tomato",
         "w_potato",
         "w_cucumber",
@@ -94,18 +94,18 @@ window.KIDS_DATA = {
       "sceneId": null,
       "wordIds": [
         "w_red",
-        "w_green",
-        "w_blue",
-        "w_yellow",
         "w_black",
+        "w_green",
         "w_white",
+        "w_blue",
         "w_pink",
+        "w_purple",
+        "w_yellow",
         "w_colour",
         "w_silver",
         "w_gold",
         "w_colourful",
-        "w_brown",
-        "w_purple"
+        "w_brown"
       ]
     },
     {
@@ -123,10 +123,13 @@ window.KIDS_DATA = {
         "w_pig",
         "w_duck",
         "w_rabbit",
+        "w_fox",
         "w_panda",
         "w_bear",
         "w_lion",
-        "w_fox",
+        "w_monkey",
+        "w_elephant",
+        "w_tiger",
         "w_bird",
         "w_fly",
         "w_frog",
@@ -140,10 +143,7 @@ window.KIDS_DATA = {
         "w_mouse",
         "w_animal",
         "w_zoo",
-        "w_monkey",
-        "w_giraffe",
-        "w_elephant",
-        "w_tiger"
+        "w_giraffe"
       ]
     },
     {
@@ -160,6 +160,10 @@ window.KIDS_DATA = {
         "w_cake",
         "w_egg",
         "w_milk",
+        "w_pizza",
+        "w_sandwich",
+        "w_hamburger",
+        "w_cheese",
         "w_fridge",
         "w_stove",
         "w_oven",
@@ -176,13 +180,9 @@ window.KIDS_DATA = {
         "w_fork",
         "w_salad",
         "w_spoon",
-        "w_pizza",
-        "w_sandwich",
         "w_rice",
         "w_soup",
         "w_beef",
-        "w_hamburger",
-        "w_cheese",
         "w_dumpling",
         "w_food",
         "w_meat",
@@ -211,6 +211,8 @@ window.KIDS_DATA = {
       "sceneId": "study",
       "wordIds": [
         "w_pen",
+        "w_ruler",
+        "w_pencil",
         "w_crayon",
         "w_coloured_pencil",
         "w_rubber",
@@ -223,11 +225,9 @@ window.KIDS_DATA = {
         "w_teacher_s_desk",
         "w_pencil_box",
         "w_glue",
-        "w_ruler",
         "w_eraser",
         "w_schoolbag",
-        "w_dictionary",
-        "w_pencil"
+        "w_dictionary"
       ]
     },
     {
@@ -240,13 +240,13 @@ window.KIDS_DATA = {
       "cover": "assets/covers/vehicles.jpg",
       "sceneId": null,
       "wordIds": [
-        "w_ship",
         "w_train",
+        "w_plane",
+        "w_ship",
         "w_traffic",
         "w_by",
         "w_left",
-        "w_straight",
-        "w_plane"
+        "w_straight"
       ]
     },
     {
@@ -282,21 +282,21 @@ window.KIDS_DATA = {
       "emoji": "🖐️",
       "bg": "#FEF9C3",
       "accent": "#EAB308",
-      "cover": null,
+      "cover": "assets/covers/body.jpg",
       "sceneId": null,
       "wordIds": [
         "w_hand",
-        "w_leg",
         "w_foot",
         "w_nose",
-        "w_face",
         "w_arm",
-        "w_head",
         "w_eye",
         "w_mouth",
-        "w_hair",
         "w_ear",
-        "w_tooth"
+        "w_tooth",
+        "w_leg",
+        "w_face",
+        "w_head",
+        "w_hair"
       ]
     },
     {
@@ -306,7 +306,7 @@ window.KIDS_DATA = {
       "emoji": "😊",
       "bg": "#F0FDF4",
       "accent": "#22C55E",
-      "cover": null,
+      "cover": "assets/covers/self.jpg",
       "sceneId": null,
       "wordIds": [
         "w_boy",
@@ -328,7 +328,7 @@ window.KIDS_DATA = {
       "emoji": "👗",
       "bg": "#FDF4FF",
       "accent": "#D946EF",
-      "cover": null,
+      "cover": "assets/covers/clothes.jpg",
       "sceneId": null,
       "wordIds": [
         "w_hat",
@@ -358,7 +358,7 @@ window.KIDS_DATA = {
       "emoji": "🌿",
       "bg": "#ECFDF5",
       "accent": "#059669",
-      "cover": null,
+      "cover": "assets/covers/nature.jpg",
       "sceneId": "park",
       "wordIds": [
         "w_sun",
@@ -2406,10 +2406,10 @@ window.KIDS_DATA = {
         "w_peach",
         "w_strawberry",
         "w_orange",
+        "w_mango",
         "w_banana",
         "w_grape",
         "w_watermelon",
-        "w_mango",
         "w_tomato",
         "w_potato",
         "w_cucumber",
@@ -2475,18 +2475,18 @@ window.KIDS_DATA = {
       "desc": "按主题精学 缤纷颜色 全部高频单词",
       "wordIds": [
         "w_red",
-        "w_green",
-        "w_blue",
-        "w_yellow",
         "w_black",
+        "w_green",
         "w_white",
+        "w_blue",
         "w_pink",
+        "w_purple",
+        "w_yellow",
         "w_colour",
         "w_silver",
         "w_gold",
         "w_colourful",
-        "w_brown",
-        "w_purple"
+        "w_brown"
       ]
     },
     {
@@ -2502,10 +2502,13 @@ window.KIDS_DATA = {
         "w_pig",
         "w_duck",
         "w_rabbit",
+        "w_fox",
         "w_panda",
         "w_bear",
         "w_lion",
-        "w_fox",
+        "w_monkey",
+        "w_elephant",
+        "w_tiger",
         "w_bird",
         "w_fly",
         "w_frog",
@@ -2519,10 +2522,7 @@ window.KIDS_DATA = {
         "w_mouse",
         "w_animal",
         "w_zoo",
-        "w_monkey",
-        "w_giraffe",
-        "w_elephant",
-        "w_tiger"
+        "w_giraffe"
       ]
     },
     {
@@ -2537,6 +2537,10 @@ window.KIDS_DATA = {
         "w_cake",
         "w_egg",
         "w_milk",
+        "w_pizza",
+        "w_sandwich",
+        "w_hamburger",
+        "w_cheese",
         "w_fridge",
         "w_stove",
         "w_oven",
@@ -2553,13 +2557,9 @@ window.KIDS_DATA = {
         "w_fork",
         "w_salad",
         "w_spoon",
-        "w_pizza",
-        "w_sandwich",
         "w_rice",
         "w_soup",
         "w_beef",
-        "w_hamburger",
-        "w_cheese",
         "w_dumpling",
         "w_food",
         "w_meat",
@@ -2586,6 +2586,8 @@ window.KIDS_DATA = {
       "desc": "按主题精学 文具教室 全部高频单词",
       "wordIds": [
         "w_pen",
+        "w_ruler",
+        "w_pencil",
         "w_crayon",
         "w_coloured_pencil",
         "w_rubber",
@@ -2598,11 +2600,9 @@ window.KIDS_DATA = {
         "w_teacher_s_desk",
         "w_pencil_box",
         "w_glue",
-        "w_ruler",
         "w_eraser",
         "w_schoolbag",
-        "w_dictionary",
-        "w_pencil"
+        "w_dictionary"
       ]
     },
     {
@@ -2613,13 +2613,13 @@ window.KIDS_DATA = {
       "title": "交通方位 · Vehicles",
       "desc": "按主题精学 交通方位 全部高频单词",
       "wordIds": [
-        "w_ship",
         "w_train",
+        "w_plane",
+        "w_ship",
         "w_traffic",
         "w_by",
         "w_left",
-        "w_straight",
-        "w_plane"
+        "w_straight"
       ]
     },
     {
@@ -2890,7 +2890,7 @@ window.KIDS_DATA = {
       "exEn": "He hurt his arm yesterday.",
       "exCn": "他昨天伤了手臂。",
       "emoji": "💪",
-      "image": null,
+      "image": "assets/words/arm.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -2908,7 +2908,7 @@ window.KIDS_DATA = {
       "exEn": "Raise your hand if you know the answer.",
       "exCn": "如果你知道答案，请举手。",
       "emoji": "🖐️",
-      "image": null,
+      "image": "assets/words/hand.jpg",
       "chunks": [
         {
           "t": "h",
@@ -2976,7 +2976,7 @@ window.KIDS_DATA = {
       "exEn": "I go to school on foot.",
       "exCn": "我步行上学。",
       "emoji": "🦶",
-      "image": null,
+      "image": "assets/words/foot.jpg",
       "chunks": [
         {
           "t": "f",
@@ -3028,7 +3028,7 @@ window.KIDS_DATA = {
       "exEn": "Close your eyes and listen.",
       "exCn": "闭上眼睛，仔细听。",
       "emoji": "👀",
-      "image": null,
+      "image": "assets/words/eye.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -3046,7 +3046,7 @@ window.KIDS_DATA = {
       "exEn": "I learn the word 'nose' today.",
       "exCn": "我今天学会了单词“鼻子”。",
       "emoji": "👃",
-      "image": null,
+      "image": "assets/words/nose.jpg",
       "chunks": [
         {
           "t": "n",
@@ -3085,7 +3085,7 @@ window.KIDS_DATA = {
       "exEn": "Open your mouth and say “ah”.",
       "exCn": "张嘴说“啊”。",
       "emoji": "👄",
-      "image": null,
+      "image": "assets/words/mouth.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -3160,7 +3160,7 @@ window.KIDS_DATA = {
       "exEn": "I learn the word 'ear' today.",
       "exCn": "我今天学会了单词“耳朵”。",
       "emoji": "👂",
-      "image": null,
+      "image": "assets/words/ear.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -3178,7 +3178,7 @@ window.KIDS_DATA = {
       "exEn": "Brush every tooth cleanly.",
       "exCn": "把每一颗牙齿刷干净。",
       "emoji": "🦷",
-      "image": null,
+      "image": "assets/words/tooth.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -3718,7 +3718,7 @@ window.KIDS_DATA = {
       "exEn": "The monkey is in the tree.",
       "exCn": "猴子在树上。",
       "emoji": "🐵",
-      "image": null,
+      "image": "assets/words/monkey.jpg",
       "chunks": null,
       "sceneId": "park"
     },
@@ -3754,7 +3754,7 @@ window.KIDS_DATA = {
       "exEn": "The fox is hiding in the grass.",
       "exCn": "狐狸正躲在草丛里。",
       "emoji": "🦊",
-      "image": null,
+      "image": "assets/words/fox.jpg",
       "chunks": [
         {
           "t": "f",
@@ -3861,7 +3861,7 @@ window.KIDS_DATA = {
       "exEn": "The mother elephant playfully sprayed a cool arc of water.",
       "exCn": "大象妈妈俏皮地喷出一道清凉的水弧。",
       "emoji": "🐘",
-      "image": null,
+      "image": "assets/words/elephant.jpg",
       "chunks": null,
       "sceneId": "park"
     },
@@ -3913,7 +3913,7 @@ window.KIDS_DATA = {
       "exEn": "I learn the word 'tiger' today.",
       "exCn": "我今天学会了单词“老虎”。",
       "emoji": "🐯",
-      "image": null,
+      "image": "assets/words/tiger.jpg",
       "chunks": null,
       "sceneId": "park"
     },
@@ -3970,7 +3970,7 @@ window.KIDS_DATA = {
       "exEn": "Woven baskets overflowed with sweet golden-orange mangoes.",
       "exCn": "竹编篮子里满满当当装着香甜的金橘色芒果。",
       "emoji": "🥭",
-      "image": null,
+      "image": "assets/words/mango.jpg",
       "chunks": [
         {
           "t": "m",
@@ -4100,7 +4100,7 @@ window.KIDS_DATA = {
       "exEn": "Bright red ripe tomatoes hung neatly along the wooden stakes.",
       "exCn": "红彤彤熟透的番茄整齐地挂在木架上。",
       "emoji": "🍅",
-      "image": null,
+      "image": "assets/words/tomato.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -4118,7 +4118,7 @@ window.KIDS_DATA = {
       "exEn": "Mom cooks warm potato soup.",
       "exCn": "妈妈煮了热土豆汤。",
       "emoji": "🥔",
-      "image": null,
+      "image": "assets/words/potato.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -4136,7 +4136,7 @@ window.KIDS_DATA = {
       "exEn": "Long crisp green cucumbers climbed up the sunny wooden frame.",
       "exCn": "长长脆嫩的绿黄瓜攀爬在阳光木格架上。",
       "emoji": "🥒",
-      "image": null,
+      "image": "assets/words/cucumber.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -4332,7 +4332,7 @@ window.KIDS_DATA = {
       "exEn": "The black dog is small.",
       "exCn": "那只黑狗很小。",
       "emoji": "⚫",
-      "image": null,
+      "image": "assets/words/black.jpg",
       "chunks": [
         {
           "t": "bl",
@@ -4366,7 +4366,7 @@ window.KIDS_DATA = {
       "exEn": "I like those purple grapes.",
       "exCn": "我喜欢那些紫葡萄。",
       "emoji": "🟣",
-      "image": null,
+      "image": "assets/words/purple.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -4418,7 +4418,7 @@ window.KIDS_DATA = {
       "exEn": "The white dog is running.",
       "exCn": "那只白狗正在跑。",
       "emoji": "⚪",
-      "image": null,
+      "image": "assets/words/white.jpg",
       "chunks": [
         {
           "t": "wh",
@@ -4504,7 +4504,7 @@ window.KIDS_DATA = {
       "exEn": "I learn the word 'pink' today.",
       "exCn": "我今天学会了单词“粉红色；粉红的”。",
       "emoji": "🩷",
-      "image": null,
+      "image": "assets/words/pink.jpg",
       "chunks": [
         {
           "t": "p",
@@ -5843,7 +5843,7 @@ window.KIDS_DATA = {
       "exEn": "Would you like some pizza?",
       "exCn": "你想吃点比萨吗？",
       "emoji": "🍕",
-      "image": null,
+      "image": "assets/words/pizza.jpg",
       "chunks": null,
       "sceneId": "cooking"
     },
@@ -5861,7 +5861,7 @@ window.KIDS_DATA = {
       "exEn": "This egg sandwich is yummy.",
       "exCn": "这个鸡蛋三明治真好吃。",
       "emoji": "🥪",
-      "image": null,
+      "image": "assets/words/sandwich.jpg",
       "chunks": null,
       "sceneId": "cooking"
     },
@@ -5967,7 +5967,7 @@ window.KIDS_DATA = {
       "exEn": "He eats a big hamburger.",
       "exCn": "他吃了一个大汉堡。",
       "emoji": "🍔",
-      "image": null,
+      "image": "assets/words/hamburger.jpg",
       "chunks": null,
       "sceneId": "cooking"
     },
@@ -5985,7 +5985,7 @@ window.KIDS_DATA = {
       "exEn": "Put some cheese on bread.",
       "exCn": "在面包上放点奶酪。",
       "emoji": "🧀",
-      "image": null,
+      "image": "assets/words/cheese.jpg",
       "chunks": null,
       "sceneId": "cooking"
     },
@@ -7293,7 +7293,7 @@ window.KIDS_DATA = {
       "exEn": "I learn the word 'book' today.",
       "exCn": "我今天学会了单词“书；书本”。",
       "emoji": "📖",
-      "image": null,
+      "image": "assets/words/book.jpg",
       "chunks": [
         {
           "t": "b",
@@ -8335,7 +8335,7 @@ window.KIDS_DATA = {
       "exEn": "Nine yellow chicks run.",
       "exCn": "九只小黄鸡在跑。",
       "emoji": "9️⃣",
-      "image": null,
+      "image": "assets/words/nine.jpg",
       "chunks": [
         {
           "t": "n",
@@ -8374,7 +8374,7 @@ window.KIDS_DATA = {
       "exEn": "Count to ten with me!",
       "exCn": "跟我一起数到十！",
       "emoji": "🔟",
-      "image": null,
+      "image": "assets/words/ten.jpg",
       "chunks": [
         {
           "t": "t",
@@ -8408,7 +8408,7 @@ window.KIDS_DATA = {
       "exEn": "Eleven flowers in a pot.",
       "exCn": "花盆里有十一朵花。",
       "emoji": "🔢",
-      "image": null,
+      "image": "assets/words/eleven.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -8426,7 +8426,7 @@ window.KIDS_DATA = {
       "exEn": "Twelve months in a year.",
       "exCn": "一年有十二个月。",
       "emoji": "🔢",
-      "image": null,
+      "image": "assets/words/twelve.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -11376,7 +11376,7 @@ window.KIDS_DATA = {
       "exEn": "The white plane is flying smoothly in the blue sky.",
       "exCn": "白色的飞机正在蓝天中平稳飞行。",
       "emoji": "✈️",
-      "image": null,
+      "image": "assets/words/plane.jpg",
       "chunks": null,
       "sceneId": null
     },
@@ -11428,7 +11428,7 @@ window.KIDS_DATA = {
       "exEn": "Taking a high-speed train is fast and green.",
       "exCn": "乘坐高铁既快捷又环保。",
       "emoji": "🚂",
-      "image": null,
+      "image": "assets/words/train.jpg",
       "chunks": [
         {
           "t": "tr",
@@ -11552,7 +11552,7 @@ window.KIDS_DATA = {
       "exEn": "My father drives a sky-blue car to work.",
       "exCn": "我爸爸开一辆天蓝色的小汽车上班。",
       "emoji": "🚗",
-      "image": null,
+      "image": "assets/words/car.jpg",
       "chunks": [
         {
           "t": "c",
@@ -11707,7 +11707,7 @@ window.KIDS_DATA = {
       "exEn": "I usually go to school by bus at seven.",
       "exCn": "我通常七点坐公交车去上学。",
       "emoji": "🚌",
-      "image": null,
+      "image": "assets/words/bus.jpg",
       "chunks": [
         {
           "t": "b",
@@ -12047,7 +12047,7 @@ window.KIDS_DATA = {
       "exEn": "I learn the word 'pen' today.",
       "exCn": "我今天学会了单词“钢笔”。",
       "emoji": "🖊️",
-      "image": null,
+      "image": "assets/words/pen.jpg",
       "chunks": [
         {
           "t": "p",
@@ -12135,7 +12135,7 @@ window.KIDS_DATA = {
       "exEn": "Use a straight ruler to draw neat lines in geometry.",
       "exCn": "在几何课上用直尺画出工整的线条。",
       "emoji": "📏",
-      "image": null,
+      "image": "assets/words/ruler.jpg",
       "chunks": null,
       "sceneId": "study"
     },
@@ -12207,7 +12207,7 @@ window.KIDS_DATA = {
       "exEn": "I learn the word 'pencil' today.",
       "exCn": "我今天学会了单词“铅笔”。",
       "emoji": "✏️",
-      "image": null,
+      "image": "assets/words/pencil.jpg",
       "chunks": null,
       "sceneId": "study"
     },
