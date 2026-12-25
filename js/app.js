@@ -6,15 +6,9 @@
   const DATA = window.KIDS_DATA;
   const STORIES = window.KIDS_STORIES || [];
   const I = () => window.KidsIcons;
+  const PHONICS_SCENE_URL = 'https://echovlog.cn/words/primary/study/';
   const wordsById = {};
   DATA.words.forEach((w) => { wordsById[w.id] = w; });
-
-  const SCENE_META = {
-    cooking: { short: '厨房', title: '烹饪区 · Cooking area', img: 'assets/scenes/cooking.jpg', hotspots: { fridge: [10, 32], carrot: [26, 39], knife: [30, 72], pot: [47, 32], pan: [67, 37], stove: [55, 62], oven: [55, 86], sink: [87, 70] } },
-    living: { short: '客厅', title: '温馨客厅 · Living room', img: 'assets/scenes/living.jpg', hotspots: { family: [50, 34], fan: [12, 25], grandfather: [37, 56], grandmother: [64, 56], trousers: [88, 39], noodles: [26, 89], 'orange juice': [51, 90], apple: [74, 89] } },
-    study: { short: '书桌', title: '书桌才艺角 · Study corner', img: 'assets/scenes/study.jpg', hotspots: { violin: [15, 45], robot: [36, 16], small: [62, 33], big: [84, 48], crayon: [22, 89], 'coloured pencil': [53, 90], rubber: [82, 89] } },
-    park: { short: '公园', title: '阳光公园 · Sunny park', img: 'assets/scenes/park.jpg', hotspots: { bird: [29, 14], fly: [68, 34], bike: [22, 34], run: [18, 63], frog: [48, 47], jump: [84, 25], fish: [53, 91], swim: [79, 89] } },
-  };
 
   let activeTab = 'learn';
   let activeThemeFilter = 'all';
@@ -182,17 +176,17 @@
       </div>
 
       <div class="section-head">
-        <h3>独家实景寻宝</h3>
-        <small>点击画面听童声拼读</small>
+        <h3>进阶 · 原版小学情景拼读</h3>
+        <small>直达 76 情景完整系统</small>
       </div>
-      <button class="scene-banner-card" id="openPanoramaBtn">
+      <a class="scene-banner-card" href="${PHONICS_SCENE_URL}" target="_blank" rel="noopener noreferrer">
         <div>
-          <span class="scene-banner-tag">自然拼读 + 情景找物</span>
-          <div class="scene-banner-title">实景寻宝 · 4 大场景</div>
-          <div class="scene-banner-sub">厨房 / 客厅 / 书桌 / 公园，边找边学超有趣</div>
+          <span class="scene-banner-tag">回声词境 · 原版保留</span>
+          <div class="scene-banner-title">小学情景拼读 · 76 情景</div>
+          <div class="scene-banner-sub">610 核心词 · 5步拆拼 / 跟读 / 找物 / 光束 / 21天</div>
         </div>
-        <img class="scene-banner-thumb" src="assets/scenes/cooking.jpg" alt="情景场景">
-      </button>
+        <img class="scene-banner-thumb" src="assets/scenes/cooking.jpg" alt="小学情景拼读">
+      </a>
     `;
 
     $('#openBookPickerBtn').onclick = openBookPicker;
@@ -212,7 +206,6 @@
     $('#view-learn').querySelectorAll('[data-game]').forEach((btn) => {
       btn.onclick = () => openGameOverlay(btn.dataset.game, bookWords, btn.querySelector('.mode-card-title').textContent);
     });
-    $('#openPanoramaBtn').onclick = () => openSceneOverlay('cooking');
   }
 
   /* ==================== Tab 2：单词卡 ==================== */
@@ -234,7 +227,7 @@
             </div>
           </div>
           <div class="theme-detail-actions">
-            ${th.sceneId ? `<button class="mini-chip-btn mint" id="thSceneBtn">实景图</button>` : ''}
+            <a class="mini-chip-btn mint" href="${PHONICS_SCENE_URL}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">76情景</a>
             <button class="mini-chip-btn blue" id="thPracticeBtn">去练习</button>
           </div>
         </div>
@@ -256,7 +249,6 @@
               </div>`;
           }).join('')}
         </div>`;
-      if (th.sceneId) $('#thSceneBtn').onclick = () => openSceneOverlay(th.sceneId);
       $('#thPracticeBtn').onclick = () => openGameOverlay('pic', words, `${th.titleCn} · 看词选图`);
       $('#view-cards').querySelectorAll('.word-tile').forEach((el) => {
         el.onclick = () => {
@@ -275,14 +267,13 @@
     $('#brandSlot').classList.remove('hidden');
     let themes = DATA.themes;
     if (activeThemeFilter === 'featured') themes = themes.filter((t) => t.wordIds.some((id) => wordsById[id]?.image));
-    if (activeThemeFilter === 'scene') themes = themes.filter((t) => t.sceneId);
 
     const has3dCount = DATA.themes.filter((t) => t.wordIds.some((id) => wordsById[id]?.image)).length;
     $('#view-cards').innerHTML = `
       <div class="cards-filter-bar">
         <button class="pill-filter ${activeThemeFilter === 'all' ? 'active' : ''}" data-f="all">全部 (${DATA.themes.length})</button>
         <button class="pill-filter ${activeThemeFilter === 'featured' ? 'active' : ''}" data-f="featured">含3D词卡 (${has3dCount})</button>
-        <button class="pill-filter ${activeThemeFilter === 'scene' ? 'active' : ''}" data-f="scene">实景寻宝</button>
+        <a class="pill-filter pill-link-mint" href="${PHONICS_SCENE_URL}" target="_blank" rel="noopener noreferrer">76 情景拼读</a>
       </div>
       <div class="themes-grid">
         ${themes.map((th) => {
@@ -296,7 +287,6 @@
                 ? `<img class="theme-tile-img" src="${th.cover}" alt="${th.titleCn}" loading="lazy">`
                 : `<div class="theme-tile-art"><div class="clay-badge">${I().themeIcon(th.id)}</div></div>`
               }
-              ${th.sceneId ? `<span class="theme-tile-scene-dot">实景</span>` : ''}
               <div class="theme-tile-scrim">
                 <span class="theme-tile-name">${th.titleEn}</span>
                 <span class="theme-tile-name" style="opacity:0.96;">${th.titleCn}</span>
@@ -761,54 +751,6 @@
           if (ev.type === 'score') showToast(`听到 "${ev.heard}" · ${ev.stars} 颗星`);
         });
       };
-    }
-    draw();
-  }
-
-  /* ---- 独家 4 大实景寻宝 ---- */
-  function openSceneOverlay(sceneId) {
-    const sc = SCENE_META[sceneId] || SCENE_META.cooking;
-    let activeWord = null;
-
-    function draw() {
-      openOverlay(sc.title);
-      const hotEntries = Object.entries(sc.hotspots);
-      $('#ovBody').innerHTML = `
-        <div class="cards-filter-bar" style="margin-bottom:10px;">
-          ${Object.entries(SCENE_META).map(([id, m]) => `
-            <button class="pill-filter ${id === sceneId ? 'active' : ''}" data-sid="${id}">${m.short}</button>
-          `).join('')}
-        </div>
-        <div class="scene-stage-wrap">
-          <img src="${sc.img}" alt="${sc.title}">
-          ${hotEntries.map(([wname, [x, y]]) => `
-            <button class="scene-hotspot ${activeWord === wname ? 'active' : ''}" data-w="${wname}" style="left:${x}%;top:${y}%;">${wname}</button>
-          `).join('')}
-        </div>
-        <div class="learn-card" style="padding:14px;">
-          ${activeWord ? (() => {
-            const wid = 'w_' + activeWord.toLowerCase().replace(/[^a-z0-9]+/g, '_');
-            const wObj = wordsById[wid];
-            if (!wObj) return `<div style="font-weight:800;">${activeWord}</div>`;
-            return `
-              <div style="font-size:24px;font-weight:800;">${wObj.word} <span style="font-size:15px;color:#5D6A85;">${wObj.cn}</span></div>
-              <div style="font-size:12.5px;color:#96A1B8;margin:4px 0 8px;font-weight:700;">${wObj.exEn} · ${wObj.exCn}</div>
-              ${wObj.chunks ? `<div class="phonics-chunks" style="margin-top:4px;">${wObj.chunks.map((c) => `<div class="p-chunk ${c.k}" style="min-width:40px;padding:5px 8px;"><strong style="font-size:16px;">${c.t}</strong><small>${c.k === 's' ? '默' : (c.p || '')}</small></div>`).join('')}</div>` : ''}`;
-          })() : `<div style="font-size:13.5px;font-weight:800;color:#5D6A85;">点一下画里的任意蓝色词标，听童声发音并看自然拼读</div>`}
-        </div>`;
-      $('#ovFoot').innerHTML = `<button id="scClose" class="btn-big-pill" style="width:100%;background:#F5ECDB;color:#5D6A85;border-bottom:4px solid #E2D4BA;">关闭实景图</button>`;
-      $('#scClose').onclick = closeOverlay;
-      $('#ovBody').querySelectorAll('[data-sid]').forEach((b) => { b.onclick = () => openSceneOverlay(b.dataset.sid); });
-      $('#ovBody').querySelectorAll('.scene-hotspot').forEach((b) => {
-        b.onclick = () => {
-          activeWord = b.dataset.w;
-          const wid = 'w_' + activeWord.toLowerCase().replace(/[^a-z0-9]+/g, '_');
-          const wObj = wordsById[wid];
-          if (wObj) { window.KidsStore.markSeen(wObj.id); window.KidsAudio.speakWord(wObj); }
-          else { window.KidsAudio.speakWord(activeWord); }
-          draw();
-        };
-      });
     }
     draw();
   }

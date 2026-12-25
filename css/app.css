@@ -375,10 +375,11 @@ html, body {
 }
 .mode-card-ico svg { width: 28px; height: 28px; }
 
-/* 独家全景拼读横幅 */
+/* 原版 76 情景拼读直达横幅 */
 .scene-banner-card {
   background: linear-gradient(135deg, #27C484 0%, #149F75 100%);
   color: #fff;
+  text-decoration: none;
   border: none;
   border-bottom: 5px solid #0C7C5B;
   border-radius: var(--radius-xl);
@@ -426,6 +427,14 @@ html, body {
   background: var(--blue);
   border-color: var(--blue-d);
   color: #fff;
+}
+.pill-link-mint {
+  text-decoration: none;
+  background: var(--mint-soft);
+  border-color: #9EE2BC;
+  color: var(--mint-d);
+  display: inline-flex;
+  align-items: center;
 }
 
 .themes-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 11px; }
@@ -869,21 +878,6 @@ html, body {
   display: flex; flex-direction: column; align-items: center; gap: 4px; cursor: pointer; font-family: inherit;
 }
 .rt-btn.active { background: var(--blue-soft); color: var(--blue-d); }
-
-/* 全景实景弹窗 */
-.scene-stage-wrap {
-  position: relative; width: 100%; border-radius: 22px; overflow: hidden;
-  box-shadow: var(--shadow-card); margin-bottom: 12px; border: 3px solid #fff;
-}
-.scene-stage-wrap img { width: 100%; display: block; }
-.scene-hotspot {
-  position: absolute; transform: translate(-50%, -50%);
-  padding: 4px 10px; border-radius: 999px;
-  background: rgba(255, 255, 255, 0.96); border: 2px solid var(--blue); border-bottom-width: 3px;
-  color: var(--ink); font-size: 11.5px; font-weight: 800;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16); cursor: pointer; white-space: nowrap; font-family: inherit;
-}
-.scene-hotspot.active { background: var(--blue); color: #fff; transform: translate(-50%, -50%) scale(1.1); }
 
 /* Toast */
 .toast {
