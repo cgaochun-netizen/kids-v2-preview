@@ -274,13 +274,14 @@
     $('#backBtn').classList.add('hidden');
     $('#brandSlot').classList.remove('hidden');
     let themes = DATA.themes;
-    if (activeThemeFilter === 'featured') themes = themes.filter((t) => t.cover);
+    if (activeThemeFilter === 'featured') themes = themes.filter((t) => t.wordIds.some((id) => wordsById[id]?.image));
     if (activeThemeFilter === 'scene') themes = themes.filter((t) => t.sceneId);
 
+    const has3dCount = DATA.themes.filter((t) => t.wordIds.some((id) => wordsById[id]?.image)).length;
     $('#view-cards').innerHTML = `
       <div class="cards-filter-bar">
         <button class="pill-filter ${activeThemeFilter === 'all' ? 'active' : ''}" data-f="all">全部 (${DATA.themes.length})</button>
-        <button class="pill-filter ${activeThemeFilter === 'featured' ? 'active' : ''}" data-f="featured">3D 精选 (${DATA.themes.filter((t) => t.cover).length})</button>
+        <button class="pill-filter ${activeThemeFilter === 'featured' ? 'active' : ''}" data-f="featured">含3D词卡 (${has3dCount})</button>
         <button class="pill-filter ${activeThemeFilter === 'scene' ? 'active' : ''}" data-f="scene">实景寻宝</button>
       </div>
       <div class="themes-grid">
@@ -368,7 +369,7 @@
     $('#view-bank').innerHTML = `
       <div class="profile-banner">
         <div class="profile-left">
-          <div class="profile-avatar">${I().ui('mascot')}</div>
+          <div class="profile-avatar" style="padding:0;overflow:hidden;"><img src="assets/covers/mascot.jpg" alt="回声小云朵" style="width:100%;height:100%;object-fit:cover;"></div>
           <div>
             <div class="profile-name">小小英语探险家</div>
             <div class="profile-sub">回声小乐园 · 共 ${total} 词 / 33 主题</div>

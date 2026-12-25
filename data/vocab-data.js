@@ -728,7 +728,7 @@ window.KIDS_DATA = {
       "emoji": "🏙️",
       "bg": "#F1F5F9",
       "accent": "#475569",
-      "cover": null,
+      "cover": "assets/covers/city.jpg",
       "sceneId": null,
       "wordIds": [
         "w_car",
@@ -754,7 +754,7 @@ window.KIDS_DATA = {
       "emoji": "🏃",
       "bg": "#FFEDD5",
       "accent": "#EA580C",
-      "cover": null,
+      "cover": "assets/covers/activities.jpg",
       "sceneId": null,
       "wordIds": [
         "w_draw",
@@ -784,7 +784,7 @@ window.KIDS_DATA = {
       "emoji": "👋",
       "bg": "#FCE7F3",
       "accent": "#DB2777",
-      "cover": null,
+      "cover": "assets/covers/actions.jpg",
       "sceneId": null,
       "wordIds": [
         "w_share",
@@ -825,7 +825,7 @@ window.KIDS_DATA = {
       "emoji": "😄",
       "bg": "#FEF9C3",
       "accent": "#D97706",
-      "cover": null,
+      "cover": "assets/covers/feelings.jpg",
       "sceneId": null,
       "wordIds": [
         "w_fast",
@@ -871,7 +871,7 @@ window.KIDS_DATA = {
       "emoji": "🌟",
       "bg": "#F3E8FF",
       "accent": "#9333EA",
-      "cover": null,
+      "cover": "assets/covers/traits.jpg",
       "sceneId": null,
       "wordIds": [
         "w_cute",
@@ -897,7 +897,7 @@ window.KIDS_DATA = {
       "emoji": "💡",
       "bg": "#ECFEFF",
       "accent": "#0891B2",
-      "cover": null,
+      "cover": "assets/covers/nouns.jpg",
       "sceneId": null,
       "wordIds": [
         "w_story",
@@ -931,7 +931,7 @@ window.KIDS_DATA = {
       "emoji": "⚡",
       "bg": "#FEF2F2",
       "accent": "#DC2626",
-      "cover": null,
+      "cover": "assets/covers/verbs.jpg",
       "sceneId": null,
       "wordIds": [
         "w_have",
@@ -964,7 +964,7 @@ window.KIDS_DATA = {
       "emoji": "🚀",
       "bg": "#F1F5F9",
       "accent": "#64748B",
-      "cover": null,
+      "cover": "assets/covers/adverbs.jpg",
       "sceneId": null,
       "wordIds": [
         "w_very",
@@ -988,7 +988,7 @@ window.KIDS_DATA = {
       "emoji": "🌍",
       "bg": "#DBEAFE",
       "accent": "#1D4ED8",
-      "cover": null,
+      "cover": "assets/covers/world.jpg",
       "sceneId": null,
       "wordIds": [
         "w_village",

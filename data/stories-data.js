@@ -153,7 +153,7 @@ window.KIDS_STORIES = [
     titleEn: 'Magic Words',
     titleCn: '礼貌万能句',
     level: '高频句式',
-    cover: null,
+    cover: 'assets/stories/magic_words.jpg',
     bg: '#FCE7F3',
     emoji: '💬',
     lines: [
@@ -171,7 +171,7 @@ window.KIDS_STORIES = [
     titleEn: 'Praise & Cheer',
     titleCn: '表扬鼓励句',
     level: '高频句式',
-    cover: null,
+    cover: 'assets/stories/praise_cheer.jpg',
     bg: '#FEF3C7',
     emoji: '🌟',
     lines: [
